@@ -1,0 +1,102 @@
+[
+  {
+    "timestamp": "2025-01-15T10:00:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 125,
+    "status_code": 200,
+    "user_id": "user_001",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:01:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 145,
+    "status_code": 200,
+    "user_id": "user_002",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:02:00Z",
+    "endpoint": "/api/payments",
+    "method": "POST",
+    "response_time_ms": 450,
+    "status_code": 200,
+    "user_id": "user_003",
+    "request_size_bytes": 512,
+    "response_size_bytes": 256
+  },
+  {
+    "timestamp": "2025-01-15T10:03:00Z",
+    "endpoint": "/api/payments",
+    "method": "POST",
+    "response_time_ms": 1450,
+    "status_code": 500,
+    "user_id": "user_001",
+    "request_size_bytes": 512,
+    "response_size_bytes": 256
+  },
+  {
+    "timestamp": "2025-01-15T10:04:00Z",
+    "endpoint": "/api/reports",
+    "method": "GET",
+    "response_time_ms": 1200,
+    "status_code": 200,
+    "user_id": "user_004",
+    "request_size_bytes": 512,
+    "response_size_bytes": 5120
+  },
+  {
+    "timestamp": "2025-01-15T10:05:00Z",
+    "endpoint": "/api/users",
+    "method": "POST",
+    "response_time_ms": 350,
+    "status_code": 201,
+    "user_id": "user_005",
+    "request_size_bytes": 1024,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:06:00Z",
+    "endpoint": "/api/search",
+    "method": "GET",
+    "response_time_ms": 280,
+    "status_code": 200,
+    "user_id": "user_002",
+    "request_size_bytes": 256,
+    "response_size_bytes": 2048
+  },
+  {
+    "timestamp": "2025-01-15T10:07:00Z",
+    "endpoint": "/api/search",
+    "method": "GET",
+    "response_time_ms": 320,
+    "status_code": 200,
+    "user_id": "user_003",
+    "request_size_bytes": 256,
+    "response_size_bytes": 2048
+  },
+  {
+    "timestamp": "2025-01-15T10:08:00Z",
+    "endpoint": "/api/payments",
+    "method": "POST",
+    "response_time_ms": 1380,
+    "status_code": 500,
+    "user_id": "user_001",
+    "request_size_bytes": 512,
+    "response_size_bytes": 256
+  },
+  {
+    "timestamp": "2025-01-15T10:09:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 135,
+    "status_code": 200,
+    "user_id": "user_004",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  }
+]

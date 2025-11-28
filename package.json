@@ -1,0 +1,26 @@
+{
+  "name": "rival-internship-assignment",
+  "version": "1.0.0",
+  "description": "API Log Analysis and Optimization Tool for Rival.io",
+  "main": "main.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "test:performance": "node tests/test_performance.js",
+    "lint": "eslint *.js tests/",
+    "start": "node main.js"
+  },
+  "keywords": [
+    "api",
+    "analytics",
+    "serverless",
+    "performance"
+  ],
+  "author": "Akanksha",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.50.0"
+  }
+}
